@@ -498,7 +498,7 @@ Contributions, issues and feature requests are welcome.
 
 ## 👤 Author
 
-**Abitesh** · [GitHub](https://github.com/Abitesh)
+**Alfred** · [GitHub](https://github.com/Alfred0920-coder)
 
 If you are a recruiter and want a quick walkthrough of the architecture or code, feel free to open an issue or reach out.
 
