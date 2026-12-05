@@ -258,7 +258,7 @@ Note: older `dev.py` / `prod.py` settings names have been replaced with `local.p
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/Abitesh/Linkship.git
+git clone https://github.com/Alfred0920-coder/Linkship.git
 cd Linkship
 ```
 
